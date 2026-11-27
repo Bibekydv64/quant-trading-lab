@@ -1,0 +1,784 @@
+(* # PYTHON + SQL ENGINEERING CURRICULUM
+## Complete Phase-Wise Learning Roadmap
+
+**Target:** Absolute beginner → Independent programmer → Advanced CLI application developer.
+
+**Teaching methodology:** Concepts → Internal Working → Questions → Exercises → Mini Projects → Phase Assessment.
+
+---
+
+# PART 1 — PYTHON PROGRAMMING
+
+## Phase 0 — Computational Thinking
+
+**Level:** Foundation
+
+**Purpose:** Teach the student how to think before writing code.
+
+### Topics
+- What is a computer program?
+- What is programming?
+- Input → Process → Output
+- Algorithms and instructions
+- Flowcharts and pseudocode
+- Logical thinking
+- Breaking large problems into small steps
+- Understanding errors and debugging mindset
+
+### 3 Coding Exercises
+1. Write an algorithm for an ATM withdrawal process.
+2. Write pseudocode for calculating a student's percentage.
+3. Create a flowchart for a shopping bill calculator.
+
+### 3 Mini Projects
+1. ATM Workflow Simulator (pseudocode).
+2. Student Result Processing Algorithm.
+3. Daily Expense Calculation Flowchart.
+
+---
+
+## Phase 1 — Python Fundamentals
+
+**Level:** Beginner
+
+**Purpose:** Understand Python syntax and basic program execution.
+
+### Topics
+- Introduction to Python
+- Python installation and IDE
+- First Python program
+- print()
+- Comments
+- Variables
+- Naming conventions
+- Data types: int, float, str, bool
+- type()
+- input()
+- Type conversion
+- Basic formatting (f-strings)
+
+### 3 Coding Exercises
+1. Personal information input and display program.
+2. Simple calculator using user input.
+3. Temperature conversion calculator.
+
+### 3 Mini Projects
+1. Personal Information Management CLI.
+2. Student Marks and Percentage Calculator.
+3. Monthly Income and Expense Calculator.
+
+---
+
+## Phase 2 — Operators & Decision Making
+
+**Level:** Beginner
+
+**Purpose:** Make programs perform calculations and make decisions.
+
+### Topics
+- Arithmetic operators
+- Comparison operators
+- Assignment operators
+- Logical operators
+- Membership operators
+- Identity operators (introduction)
+- Operator precedence
+- if, elif, else
+- Nested conditions
+- Conditional expressions
+
+### 3 Coding Exercises
+1. Check whether a number is positive, negative, or zero.
+2. Create a student grading system.
+3. Build an age-based eligibility checker.
+
+### 3 Mini Projects
+1. ATM Eligibility Simulator.
+2. Electricity Bill Calculator.
+3. Student Admission Eligibility System.
+
+---
+
+## Phase 3 — Loops & Repetition
+
+**Level:** Beginner
+
+**Purpose:** Automate repetitive instructions.
+
+### Topics
+- Why loops exist
+- for loop
+- while loop
+- range()
+- break
+- continue
+- pass
+- Nested loops
+- Loop tracing
+- Infinite loops and termination conditions
+
+### 3 Coding Exercises
+1. Generate multiplication tables.
+2. Calculate the sum of numbers from 1 to N.
+3. Generate number and star patterns.
+
+### 3 Mini Projects
+1. Number Guessing Game.
+2. CLI Multiplication Practice System.
+3. Automated Menu-Based Calculator.
+
+---
+
+## Phase 4 — Data Structures
+
+**Level:** Intermediate
+
+**Purpose:** Store, organize, access, and manipulate data.
+
+### Topics
+- Strings and string methods
+- Indexing and slicing
+- Lists
+- List methods
+- Tuples
+- Sets
+- Dictionaries
+- Nested data structures
+- Iteration over collections
+- Mutable vs immutable
+- References and object identity
+- List comprehensions
+- Dictionary and set comprehensions
+
+### 3 Coding Exercises
+1. Remove duplicate values from a list.
+2. Count word frequency using dictionaries.
+3. Search, update, and filter student records.
+
+### 3 Mini Projects
+1. Contact Management CLI.
+2. Shopping Cart Management System.
+3. Student Records Management System (in-memory).
+
+---
+
+## Phase 5 — Functions & Modular Programming
+
+**Level:** Intermediate
+
+**Purpose:** Build reusable and organized programs.
+
+### Topics
+- What is a function?
+- Defining and calling functions
+- Parameters and arguments
+- Return vs print
+- Default arguments
+- Keyword arguments
+- Positional arguments
+- *args and **kwargs
+- Local and global scope
+- Lambda functions
+- Recursion
+- Function composition
+- Modular programming
+
+### 3 Coding Exercises
+1. Create a calculator using separate functions.
+2. Create reusable functions for student grade calculations.
+3. Build a billing program using function composition.
+
+### 3 Mini Projects
+1. Modular Billing Management CLI.
+2. Quiz and Examination System.
+3. Employee Salary Calculator.
+
+---
+
+## Phase 6 — Object-Oriented Programming
+
+**Level:** Intermediate → Advanced
+
+**Purpose:** Model real-world entities and organize complex software.
+
+### Topics
+- Procedural vs object-oriented programming
+- Classes and objects
+- Attributes and methods
+- self
+- __init__()
+- Instance vs class variables
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Method overriding
+- Class methods and static methods
+- Composition
+- Dunder methods
+
+### 3 Coding Exercises
+1. Create a BankAccount class with deposit and withdrawal methods.
+2. Implement inheritance using Person, Student, and Teacher.
+3. Implement composition between Order and Product classes.
+
+### 3 Mini Projects
+1. Bank Account Management CLI.
+2. Library Management System (in-memory).
+3. Employee Management System (in-memory).
+
+---
+
+## Phase 7 — File Handling & Data Persistence
+
+**Level:** Intermediate
+
+**Purpose:** Make programs remember data beyond execution.
+
+### Topics
+- What is file handling?
+- File modes
+- open() and close()
+- read(), readline(), write()
+- with statement
+- Text files
+- CSV files
+- JSON files
+- Serialization basics
+- pathlib
+- File and directory operations
+
+### 3 Coding Exercises
+1. Create and read a text file.
+2. Store and retrieve student records using JSON.
+3. Read CSV data and calculate average marks.
+
+### 3 Mini Projects
+1. File-Based Expense Tracker.
+2. JSON Contact Management CLI.
+3. CSV-Based Inventory Management System.
+
+---
+
+## Phase 8 — Exception Handling & Debugging
+
+**Level:** Intermediate
+
+**Purpose:** Build reliable programs that handle unexpected situations.
+
+### Topics
+- Syntax errors
+- Runtime errors
+- Logical errors
+- Tracebacks
+- try and except
+- Multiple exceptions
+- else and finally
+- raise
+- Custom exceptions
+- Debugging techniques
+- Assertions
+
+### 3 Coding Exercises
+1. Handle invalid user input.
+2. Create custom exceptions for insufficient balance.
+3. Debug programs containing multiple errors.
+
+### 3 Mini Projects
+1. Robust Banking CLI.
+2. Error-Resistant Calculator.
+3. Validated Student Registration System.
+
+---
+
+## Phase 9 — Modules, Packages & Environment
+
+**Level:** Intermediate
+
+**Purpose:** Understand how real Python projects are structured.
+
+### Topics
+- Built-in modules
+- import and from import
+- Creating custom modules
+- Packages
+- pip
+- Virtual environments
+- requirements.txt
+- Python project structure
+- Dependency management
+- Standard library exploration
+
+### 3 Coding Exercises
+1. Create a custom mathematics module.
+2. Separate a calculator into multiple modules.
+3. Build a reusable validation package.
+
+### 3 Mini Projects
+1. Modular Inventory Management CLI.
+2. Modular Banking Application.
+3. Reusable Student Management Package.
+
+---
+
+## Phase 10 — Algorithms & Data Structures
+
+**Level:** Advanced
+
+**Purpose:** Develop efficient problem-solving and computational thinking.
+
+### Topics
+- Algorithm analysis
+- Big O notation
+- Time and space complexity
+- Linear search
+- Binary search
+- Sorting algorithms
+- Stack
+- Queue
+- Linked list
+- Hash tables
+- Recursion and backtracking
+- Problem-solving patterns
+
+### 3 Coding Exercises
+1. Implement linear and binary search.
+2. Implement bubble sort, insertion sort, and selection sort.
+3. Implement stack and queue operations.
+
+### 3 Mini Projects
+1. Algorithm Practice CLI.
+2. Student Ranking and Sorting System.
+3. Library Search and Recommendation Simulator.
+
+---
+
+## Phase 11 — Professional Python Development
+
+**Level:** Advanced
+
+**Purpose:** Develop professional coding habits and maintainable applications.
+
+### Topics
+- Iterators and iterables
+- Generators and yield
+- Decorators
+- Closures
+- Context managers
+- Type hints
+- Dataclasses
+- Logging
+- Unit testing
+- pytest
+- Code quality and formatting
+- Documentation
+- Clean code
+- Design principles (SOLID introduction)
+
+### 3 Coding Exercises
+1. Create a custom decorator for execution time.
+2. Create a generator for processing large datasets.
+3. Write unit tests for a banking application.
+
+### 3 Mini Projects
+1. Tested and Documented Task Manager CLI.
+2. Logging-Based Expense Management CLI.
+3. Configurable File Processing Application.
+
+---
+
+## Phase 12 — Advanced Python Internals
+
+**Level:** Advanced
+
+**Purpose:** Understand Python's runtime and performance characteristics.
+
+### Topics
+- Python execution model
+- Bytecode and CPython overview
+- Namespaces and scope
+- Memory management
+- Reference counting
+- Garbage collection
+- GIL
+- Threading
+- Multiprocessing
+- Asyncio
+- Performance profiling
+- Optimization
+
+### 3 Coding Exercises
+1. Compare execution time of different algorithms.
+2. Implement a multithreaded task processor.
+3. Build an asynchronous task execution example.
+
+### 3 Mini Projects
+1. Concurrent File Processing CLI.
+2. Performance Benchmarking Tool.
+3. Asynchronous Data Collection CLI.
+
+---
+
+## Phase 13 — Database & Backend Foundations (Python Preparation)
+
+**Level:** Professional
+
+**Purpose:** Understand database concepts and connect Python applications to persistent data and external services.
+
+### Topics
+- Database fundamentals
+- Relational database introduction
+- Tables, rows, and columns
+- Primary and foreign keys
+- SQL introduction
+- SQLite overview
+- Python database connectivity
+- CRUD fundamentals
+- Transactions introduction
+- SQL injection prevention
+- REST API fundamentals
+- HTTP requests
+- Flask or FastAPI introduction
+- Authentication basics
+
+### 3 Coding Exercises
+1. Connect Python to SQLite and create a table.
+2. Insert and retrieve student records.
+3. Implement basic CRUD operations using Python.
+
+### 3 Mini Projects
+1. SQLite-Based Student Management CLI.
+2. SQLite-Based Inventory Management CLI.
+3. SQLite-Based Library Management CLI.
+
+---
+
+# PART 2 — SQL DATABASE ENGINEERING
+
+**Prerequisite:** Completion of Python foundations and Phase 13 database introduction.
+
+## Phase 14 — SQL Fundamentals
+
+**Level:** Beginner
+
+**Purpose:** Understand relational databases and communicate with them using SQL.
+
+### Topics
+- What is SQL?
+- What is an RDBMS?
+- Database vs table
+- Rows and columns
+- SQL data types
+- CREATE DATABASE
+- CREATE TABLE
+- INSERT INTO
+- SELECT
+- UPDATE
+- DELETE
+- DROP and TRUNCATE
+- NULL values
+
+### 3 Coding Exercises
+1. Create a student database and insert records.
+2. Retrieve selected columns using SELECT.
+3. Update and delete specific records.
+
+### 3 Mini Projects
+1. Student Database CLI.
+2. Employee Records Database.
+3. Product Catalog Database.
+
+---
+
+## Phase 15 — SQL Filtering & Data Manipulation
+
+**Level:** Beginner → Intermediate
+
+**Purpose:** Retrieve precise information from databases.
+
+### Topics
+- WHERE
+- AND, OR, NOT
+- IN
+- BETWEEN
+- LIKE
+- ORDER BY
+- LIMIT
+- DISTINCT
+- IS NULL
+- Aliases
+- CASE WHEN
+- Aggregate functions
+- GROUP BY
+- HAVING
+
+### 3 Coding Exercises
+1. Find students scoring above a specified mark.
+2. Calculate department-wise average salaries.
+3. Find the top five most expensive products.
+
+### 3 Mini Projects
+1. Student Performance Analytics CLI.
+2. Employee Salary Analysis System.
+3. Product Sales Reporting System.
+
+---
+
+## Phase 16 — SQL Relationships & JOINs
+
+**Level:** Intermediate
+
+**Purpose:** Understand relational database design and combine information from multiple tables.
+
+### Topics
+- Primary keys
+- Foreign keys
+- One-to-one relationships
+- One-to-many relationships
+- Many-to-many relationships
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- FULL OUTER JOIN
+- CROSS JOIN
+- Self JOIN
+- Junction tables
+
+### 3 Coding Exercises
+1. Join students with departments.
+2. Retrieve customer orders with product details.
+3. Find employees without assigned departments.
+
+### 3 Mini Projects
+1. Library Relational Database.
+2. Customer and Order Management Database.
+3. College Management Database.
+
+---
+
+## Phase 17 — SQL Constraints & Database Design
+
+**Level:** Intermediate → Advanced
+
+**Purpose:** Build consistent, reliable, and well-structured databases.
+
+### Topics
+- NOT NULL
+- UNIQUE
+- PRIMARY KEY
+- FOREIGN KEY
+- CHECK
+- DEFAULT
+- Referential integrity
+- Database normalization
+- First Normal Form (1NF)
+- Second Normal Form (2NF)
+- Third Normal Form (3NF)
+- ER diagrams
+- Database schema design
+
+### 3 Coding Exercises
+1. Design a normalized student database.
+2. Implement foreign key constraints.
+3. Identify and correct database redundancy.
+
+### 3 Mini Projects
+1. University Database Design.
+2. Hospital Database Design.
+3. E-commerce Database Design.
+
+---
+
+## Phase 18 — Advanced SQL Queries
+
+**Level:** Advanced
+
+**Purpose:** Solve complex analytical problems using SQL.
+
+### Topics
+- Subqueries
+- Correlated subqueries
+- Common Table Expressions (CTEs)
+- Recursive CTEs
+- Window functions
+- ROW_NUMBER()
+- RANK()
+- DENSE_RANK()
+- PARTITION BY
+- LAG() and LEAD()
+- UNION and UNION ALL
+- INTERSECT and EXCEPT
+- Conditional aggregation
+- Advanced CASE expressions
+
+### 3 Coding Exercises
+1. Find the second-highest salary.
+2. Rank employees within each department.
+3. Calculate month-over-month sales growth.
+
+### 3 Mini Projects
+1. Advanced Employee Analytics CLI.
+2. Monthly Sales Intelligence System.
+3. Student Ranking and Performance Analytics.
+
+---
+
+## Phase 19 — SQL Transactions & Performance
+
+**Level:** Advanced
+
+**Purpose:** Understand database reliability, concurrency, and query optimization.
+
+### Topics
+- Transactions
+- COMMIT
+- ROLLBACK
+- SAVEPOINT
+- ACID properties
+- Isolation levels
+- Concurrency
+- Locks
+- Indexes
+- Clustered and non-clustered index concepts
+- EXPLAIN / query plans
+- Query optimization
+- Views
+- Stored procedures (database-dependent)
+- Triggers
+
+### 3 Coding Exercises
+1. Implement a transaction with rollback.
+2. Analyze a slow query using an execution plan.
+3. Compare indexed and non-indexed query performance.
+
+### 3 Mini Projects
+1. Transaction-Based Banking Database.
+2. Database Performance Analysis CLI.
+3. Audit Logging Database System.
+
+---
+
+# PART 3 — PYTHON + SQL INTEGRATION
+
+## Phase 20 — Python Database Engineering
+
+**Level:** Advanced
+
+**Purpose:** Connect Python application architecture with relational databases.
+
+### Topics
+- Python database drivers
+- sqlite3 and PostgreSQL connectivity
+- Database connection management
+- Parameterized queries
+- CRUD architecture
+- Repository pattern
+- Service layer
+- Database transactions
+- Context managers
+- Data validation
+- Error handling
+- Configuration management
+- Environment variables
+
+### 3 Coding Exercises
+1. Build a reusable database connection module.
+2. Create a repository with CRUD methods.
+3. Implement transaction-safe money transfers.
+
+### 3 Mini Projects
+1. Python + SQL Student Management CLI.
+2. Python + SQL Inventory Management CLI.
+3. Python + SQL Employee Management CLI.
+
+---
+
+## Phase 21 — Advanced CLI Application Architecture
+
+**Level:** Professional
+
+**Purpose:** Design scalable, maintainable command-line applications.
+
+### Topics
+- CLI application architecture
+- Separation of concerns
+- Presentation layer
+- Business logic layer
+- Repository layer
+- Database layer
+- Command routing
+- Menu systems
+- Authentication
+- Role-based access control
+- Logging
+- Testing
+- Configuration
+- Database migrations
+- Input validation
+- Application security
+
+### 3 Coding Exercises
+1. Design a reusable CLI command router.
+2. Implement role-based authorization.
+3. Build automated tests for application services.
+
+### 3 Mini Projects
+1. Professional Library Management CLI.
+2. Multi-User Task Management CLI.
+3. Mini ERP Management CLI.
+
+---
+
+# FINAL CAPSTONE PROJECTS
+
+Complete these independently after the curriculum.
+
+1. **Banking Management System**
+   - Users, accounts, transactions, balances
+   - Secure transaction handling
+   - SQL relational database
+
+2. **Inventory & Sales Management System**
+   - Products, suppliers, customers, orders
+   - Stock management
+   - Sales reports and analytics
+
+3. **College Management System**
+   - Students, teachers, departments, attendance
+   - Marks and examinations
+   - Relational database
+
+4. **Mini ERP System**
+   - Employee management
+   - Inventory
+   - Sales and purchases
+   - Payments
+   - Reporting
+
+5. **Personal Finance Management System**
+   - Income and expenses
+   - Categories and budgets
+   - Monthly analytics
+   - SQL reporting
+
+---
+
+# PHASE COMPLETION RULES
+
+Every phase must include:
+
+1. Conceptual understanding questions.
+2. Multiple output-prediction questions.
+3. Debugging challenges.
+4. Three independent coding exercises.
+5. Three mini-projects.
+6. One final phase assessment.
+7. Honest evaluation and identification of weak areas.
+
+**Learning principle:**
+
+Understand → Reason → Predict → Code → Debug → Build → Evaluate.
+
+Never advance simply because the student has completed the topics. Advance when the student can independently demonstrate understanding.
+
+**Final objective:** Build a student who can independently develop professional Python + SQL CLI applications without copying tutorials. *)
