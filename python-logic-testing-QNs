@@ -128,3 +128,65 @@ else:
     print(result)
 
 
+
+
+
+
+# **Level:** Beginner
+
+# **Purpose:** Automate repetitive instructions.
+
+#Topics
+# - Why loops exist
+# - for loop
+# - while loop
+# - range()
+# - break
+# - continue
+# - pass
+# - Nested loops
+# - Loop tracing
+# - Infinite loops and termination conditions
+
+# list = [1,2,3,4,5,6,7,8]
+
+# for num in list:
+#     if num % 2 == 0:
+#         pass
+
+#     else:
+#         pass
+
+
+# for num in range(100):
+#     if num % 2 == 0:
+#         break
+#     else:
+#         print(num)
+
+# for nun in list:
+    # for sum in list:
+    #     pass
+
+
+
+
+
+# 3 Coding Exercises
+# 1. Generate multiplication tables.
+# 2. Calculate the sum of numbers from 1 to N.
+
+# sum = 0
+
+# user_number = int(input('Enter nur'))
+
+# for num in range(user_number):
+#     sum += num
+
+#  3 Mini Projects
+# 1. Number Guessing Game.
+# 2. CLI Multiplication Practice System.
+
+
+
+
