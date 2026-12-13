@@ -1,5 +1,47 @@
+-----------------------------------------------------FIRST-PAGES------------------------------------------------------------------------------
+from flask import Blueprint, render_template
 
+dashboard_bp = Blueprint('dashboard', __name__, url_prefix='/dashboard')
 
+@dashboard_bp.route('/')
+def index():
+    return render_template('dashboard/index.html')
+---------------------------------------------------SECOND-PAGES----------------------------------------------------------------------------
+from blueprints.landing import landing_bp
+from blueprints.dashboard import dashboard_bp
+
+app.register_blueprint(landing_bp)
+app.register_blueprint(dashboard_bp)
+---------------------------------------------------------THIRD-PAGES-------------------------------------------------------------------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}My Site{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    {% include 'partials/navbar.html' %}
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    {% include 'partials/footer.html' %}
+</body>
+</html>
+------------------------------------------------------------FOURT-PAGE-------------------------------------------------------------------------------------------
+{% extends 'base.html' %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+    <section aria-labelledby="dash-title">
+        <h2 id="dash-title">Dashboard Overview</h2>
+        <!-- New content goes here -->
+    </section>
+{% endblock %}
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # name = input('enter name')
 # print(name)
