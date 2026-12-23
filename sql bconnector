@@ -1,0 +1,345 @@
+# MySQL Connector/Python – Connection & CRUD Notes
+
+## 1. Installation
+
+```bash
+pip install mysql-connector-python
+```
+
+## 2. Import Library
+
+```python
+import mysql.connector
+```
+
+## 3. Connect Python to MySQL
+
+```python
+import mysql.connector
+
+db = mysql.connector.connect(
+    host="localhost",
+    user="root",
+    password="your_password",
+    database="company",
+    port=3306
+)
+
+print("Connected:", db.is_connected())
+```
+
+## 4. Create Cursor
+
+A cursor executes SQL queries.
+
+```python
+cursor = db.cursor()
+```
+
+## 5. Create Database
+
+```python
+cursor.execute("CREATE DATABASE company")
+```
+
+Note: Connect without specifying `database` when creating a new database.
+
+## 6. Create Table
+
+```python
+query = """
+CREATE TABLE employees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) UNIQUE,
+    salary DECIMAL(10,2)
+)
+"""
+
+cursor.execute(query)
+```
+
+## 7. INSERT – Create Records
+
+```python
+query = """
+INSERT INTO employees (name, email, salary)
+VALUES (%s, %s, %s)
+"""
+
+values = ("Bibek", "bibek@example.com", 50000)
+
+cursor.execute(query, values)
+
+db.commit()
+```
+
+### Insert Multiple Records
+
+```python
+query = """
+INSERT INTO employees (name, email, salary)
+VALUES (%s, %s, %s)
+"""
+
+values = [
+    ("Ram", "ram@example.com", 40000),
+    ("Shyam", "shyam@example.com", 45000),
+    ("Hari", "hari@example.com", 55000)
+]
+
+cursor.executemany(query, values)
+
+db.commit()
+```
+
+## 8. SELECT – Read Records
+
+### Fetch All Records
+
+```python
+cursor.execute("SELECT * FROM employees")
+
+records = cursor.fetchall()
+
+for row in records:
+    print(row)
+```
+
+### Fetch One Record
+
+```python
+cursor.execute("SELECT * FROM employees")
+
+record = cursor.fetchone()
+
+print(record)
+```
+
+### Fetch Multiple Records
+
+```python
+cursor.execute("SELECT * FROM employees")
+
+records = cursor.fetchmany(3)
+
+print(records)
+```
+
+### Fetch Using WHERE
+
+```python
+query = "SELECT * FROM employees WHERE id = %s"
+
+cursor.execute(query, (1,))
+
+record = cursor.fetchone()
+
+print(record)
+```
+
+### Dictionary Cursor
+
+```python
+cursor = db.cursor(dictionary=True)
+
+cursor.execute("SELECT * FROM employees")
+
+records = cursor.fetchall()
+
+for row in records:
+    print(row["name"])
+    print(row["email"])
+```
+
+## 9. UPDATE – Modify Records
+
+```python
+query = """
+UPDATE employees
+SET name = %s, salary = %s
+WHERE id = %s
+"""
+
+values = ("Bibek", 60000, 1)
+
+cursor.execute(query, values)
+
+db.commit()
+```
+
+## 10. DELETE – Remove Records
+
+```python
+query = "DELETE FROM employees WHERE id = %s"
+
+cursor.execute(query, (1,))
+
+db.commit()
+```
+
+## 11. SEARCH – Find Records
+
+```python
+query = """
+SELECT * FROM employees
+WHERE name LIKE %s
+"""
+
+search = "%Bibek%"
+
+cursor.execute(query, (search,))
+
+records = cursor.fetchall()
+
+print(records)
+```
+
+## 12. ORDER BY – Sort Records
+
+```python
+query = """
+SELECT * FROM employees
+ORDER BY salary DESC
+"""
+
+cursor.execute(query)
+
+records = cursor.fetchall()
+```
+
+- ASC = Ascending order
+- DESC = Descending order
+
+## 13. LIMIT – Restrict Records
+
+```python
+query = "SELECT * FROM employees LIMIT %s"
+
+cursor.execute(query, (5,))
+
+records = cursor.fetchall()
+```
+
+## 14. COUNT – Count Records
+
+```python
+cursor.execute("SELECT COUNT(*) FROM employees")
+
+total = cursor.fetchone()
+
+print(total[0])
+```
+
+## 15. Transaction Management
+
+### Commit
+
+Saves database changes.
+
+```python
+db.commit()
+```
+
+### Rollback
+
+Cancels uncommitted changes.
+
+```python
+db.rollback()
+```
+
+Example:
+
+```python
+try:
+    cursor.execute(
+        "UPDATE employees SET salary = %s WHERE id = %s",
+        (70000, 1)
+    )
+
+    db.commit()
+
+except mysql.connector.Error as error:
+    db.rollback()
+    print(error)
+```
+
+## 16. Error Handling
+
+```python
+import mysql.connector
+
+try:
+    db = mysql.connector.connect(
+        host="localhost",
+        user="root",
+        password="your_password",
+        database="company"
+    )
+
+    cursor = db.cursor()
+
+    cursor.execute("SELECT * FROM employees")
+
+    records = cursor.fetchall()
+
+    for row in records:
+        print(row)
+
+except mysql.connector.Error as error:
+    print("Database Error:", error)
+
+finally:
+    if "cursor" in locals():
+        cursor.close()
+
+    if "db" in locals() and db.is_connected():
+        db.close()
+```
+
+## 17. Close Connection
+
+Always close the cursor and connection when finished.
+
+```python
+cursor.close()
+db.close()
+```
+
+## 18. Important Methods
+
+| Method | Purpose |
+|---|---|
+| connect() | Connect to MySQL |
+| cursor() | Create cursor |
+| execute() | Execute SQL query |
+| executemany() | Execute multiple operations |
+| fetchone() | Fetch one row |
+| fetchmany() | Fetch multiple rows |
+| fetchall() | Fetch all remaining rows |
+| commit() | Save transaction |
+| rollback() | Undo uncommitted changes |
+| close() | Close cursor or connection |
+| is_connected() | Check connection status |
+
+## 19. Important Rules
+
+1. Always use parameterized queries (`%s`).
+2. Use `commit()` after INSERT, UPDATE and DELETE.
+3. Use `rollback()` when a transaction fails.
+4. Always close cursors and connections.
+5. Never concatenate user input into SQL queries.
+6. Use `WHERE` carefully with UPDATE and DELETE.
+7. Protect database passwords.
+
+## 20. CRUD Summary
+
+| CRUD | SQL | Python Method |
+|---|---|---|
+| Create | INSERT | cursor.execute() |
+| Read | SELECT | cursor.execute() |
+| Update | UPDATE | cursor.execute() |
+| Delete | DELETE | cursor.execute() |
+
+**Official Documentation:** https://dev.mysql.com/doc/connector-python/en/
