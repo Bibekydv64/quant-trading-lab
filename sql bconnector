@@ -4,13 +4,13 @@
 
 ```bash
 pip install mysql-connector-python
-```
+```--------------------------------------------------------------------------
 
 ## 2. Import Library
 
 ```python
 import mysql.connector
-```
+```---------------------------------------------------------------------------------
 
 ## 3. Connect Python to MySQL
 
@@ -26,7 +26,7 @@ db = mysql.connector.connect(
 )
 
 print("Connected:", db.is_connected())
-```
+```-------------------------------------------------------------
 
 ## 4. Create Cursor
 
@@ -34,13 +34,13 @@ A cursor executes SQL queries.
 
 ```python
 cursor = db.cursor()
-```
+```-------------------------------------------------------------------------------------
 
 ## 5. Create Database
 
 ```python
 cursor.execute("CREATE DATABASE company")
-```
+```-------------------------------------------------------------------------------------
 
 Note: Connect without specifying `database` when creating a new database.
 
@@ -57,7 +57,7 @@ CREATE TABLE employees (
 """
 
 cursor.execute(query)
-```
+```--------------------------------------------------------------------------------------
 
 ## 7. INSERT – Create Records
 
@@ -91,7 +91,7 @@ values = [
 cursor.executemany(query, values)
 
 db.commit()
-```
+```---------------------------------------------------------------------------------------------------
 
 ## 8. SELECT – Read Records
 
@@ -150,7 +150,7 @@ records = cursor.fetchall()
 for row in records:
     print(row["name"])
     print(row["email"])
-```
+```--------------------------------------------------------------------------------------------------------------------------
 
 ## 9. UPDATE – Modify Records
 
@@ -166,7 +166,7 @@ values = ("Bibek", 60000, 1)
 cursor.execute(query, values)
 
 db.commit()
-```
+```--------------------------------------------------------------------------------
 
 ## 10. DELETE – Remove Records
 
@@ -176,7 +176,7 @@ query = "DELETE FROM employees WHERE id = %s"
 cursor.execute(query, (1,))
 
 db.commit()
-```
+```------------------------------------------------------------------------
 
 ## 11. SEARCH – Find Records
 
@@ -193,7 +193,7 @@ cursor.execute(query, (search,))
 records = cursor.fetchall()
 
 print(records)
-```
+```---------------------------------------------------------------------------------
 
 ## 12. ORDER BY – Sort Records
 
@@ -206,7 +206,7 @@ ORDER BY salary DESC
 cursor.execute(query)
 
 records = cursor.fetchall()
-```
+```-----------------------------------------------------------------------
 
 - ASC = Ascending order
 - DESC = Descending order
@@ -219,7 +219,7 @@ query = "SELECT * FROM employees LIMIT %s"
 cursor.execute(query, (5,))
 
 records = cursor.fetchall()
-```
+```---------------------------------------------------------------------------
 
 ## 14. COUNT – Count Records
 
@@ -229,7 +229,7 @@ cursor.execute("SELECT COUNT(*) FROM employees")
 total = cursor.fetchone()
 
 print(total[0])
-```
+```--------------------------------------------------------------------
 
 ## 15. Transaction Management
 
@@ -263,7 +263,7 @@ try:
 except mysql.connector.Error as error:
     db.rollback()
     print(error)
-```
+```----------------------------------------------------------------------------------------------
 
 ## 16. Error Handling
 
@@ -296,7 +296,7 @@ finally:
 
     if "db" in locals() and db.is_connected():
         db.close()
-```
+```----------------------------------------------------------------------------------------------------
 
 ## 17. Close Connection
 
@@ -322,7 +322,7 @@ db.close()
 | rollback() | Undo uncommitted changes |
 | close() | Close cursor or connection |
 | is_connected() | Check connection status |
-
+---------------------------------------------------------------------------------------
 ## 19. Important Rules
 
 1. Always use parameterized queries (`%s`).
@@ -332,7 +332,7 @@ db.close()
 5. Never concatenate user input into SQL queries.
 6. Use `WHERE` carefully with UPDATE and DELETE.
 7. Protect database passwords.
-
+--------------------------------------------------------------------------------------
 ## 20. CRUD Summary
 
 | CRUD | SQL | Python Method |
